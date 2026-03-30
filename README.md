@@ -67,7 +67,7 @@ Vapour resistance per layer: **Rv = 50 × (d/100) × μ**
 ### Build from Source
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Condens.git
+git clone https://github.com/bosne28/Condens.git
 cd Condens
 # Open Condens.sln in Visual Studio and press F5
 ```
