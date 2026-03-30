@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32228.430
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Condens", "Condens\Condens.csproj", "{0454B1A1-935C-4E27-A78E-A04E5CC76918}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0454B1A1-935C-4E27-A78E-A04E5CC76918}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0454B1A1-935C-4E27-A78E-A04E5CC76918}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0454B1A1-935C-4E27-A78E-A04E5CC76918}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0454B1A1-935C-4E27-A78E-A04E5CC76918}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EDAEB497-E3F4-4295-8E43-F570C1EC0414}
+	EndGlobalSection
+EndGlobal

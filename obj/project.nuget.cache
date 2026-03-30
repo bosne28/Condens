@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "bGxVt5ZpYrMGf7JFm8r6TlLhvZMk7fxGa15GEcpUfTz/9C8GG1m017YPmveX/pLtBzjJTgazmbJegqVUF35aKA==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Bosnegeanu AG\\source\\repos\\Condens\\Condens\\Condens.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Bosnegeanu AG\\.nuget\\packages\\oxyplot.core\\2.1.2\\oxyplot.core.2.1.2.nupkg.sha512",
+    "C:\\Users\\Bosnegeanu AG\\.nuget\\packages\\oxyplot.windowsforms\\2.1.2\\oxyplot.windowsforms.2.1.2.nupkg.sha512"
+  ],
+  "logs": []
+}
